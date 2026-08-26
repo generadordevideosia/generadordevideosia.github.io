@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="es">
 <head>
@@ -15,7 +16,9 @@
     <a class="brand" href="index.html" aria-label="Generador de Videos IA — Inicio"><img src="app-icon.png" alt="" width="48" height="48"><span>Generador de Videos IA</span></a>
     <nav aria-label="Navegación principal">
       <a href="#funciones">Funciones</a>
+      <a href="#producto">Producto</a>
       <a href="#tiktok">TikTok</a>
+      <a href="#seguridad">Datos</a>
       <a href="#soporte">Soporte</a>
       <a href="privacidad.html">Privacidad</a>
     </nav>
@@ -26,27 +29,39 @@
       <div class="hero-copy">
         <img class="hero-icon" src="app-icon.png" alt="Ícono de Generador de Videos IA" width="128" height="128">
         <span class="eyebrow">Aplicación de escritorio para macOS</span>
-        <h1>De una historia a un video listo para publicar.</h1>
-        <p>Generador de Videos IA ayuda a creadores a producir videos narrados con imágenes, subtítulos y música, revisarlos y publicarlos desde un flujo local y controlado.</p>
+        <h1>Una aplicación de escritorio para producir, revisar y publicar videos.</h1>
+        <p>Generador de Videos IA ayuda a creadores a convertir una historia en videos narrados para YouTube y TikTok. El trabajo se realiza en la computadora del usuario; cada publicación requiere una confirmación explícita.</p>
         <div class="hero-actions">
           <a class="button" href="#tiktok">Ver integración con TikTok</a>
           <a class="button secondary" href="#soporte">Contactar soporte</a>
         </div>
       </div>
       <div class="workflow" aria-label="Flujo de trabajo">
-        <div><span>01</span><strong>Crear</strong><small>Guion, voz e imágenes</small></div>
-        <div><span>02</span><strong>Revisar</strong><small>Video, texto y permisos</small></div>
-        <div><span>03</span><strong>Publicar</strong><small>TikTok o YouTube</small></div>
+        <div><span>01</span><strong>Crear</strong><small>Guion, voz, escenas y montaje</small></div>
+        <div><span>02</span><strong>Revisar</strong><small>Video, título, texto y privacidad</small></div>
+        <div><span>03</span><strong>Publicar</strong><small>Confirmación por plataforma</small></div>
       </div>
     </section>
 
-    <section id="funciones" class="section">
+    <section id="producto" class="section">
       <span class="eyebrow">Funciones</span>
-      <h2>Un proceso completo, con decisiones en manos del creador.</h2>
+      <h2>Un producto de escritorio, no una página de inicio de sesión.</h2>
+      <p class="section-intro">Este sitio documenta una aplicación de macOS. No ofrece cuentas web, registro ni acceso desde el navegador: los proyectos, archivos y ajustes se gestionan localmente por la persona que usa la aplicación.</p>
       <div class="cards">
-        <article><h3>Producción asistida</h3><p>Genera guiones, narración, escenas visuales, subtítulos y música para formatos horizontal y vertical.</p></article>
-        <article><h3>Revisión antes de publicar</h3><p>El creador revisa el video, título, descripción, privacidad e interacciones antes de autorizar cualquier publicación.</p></article>
-        <article><h3>Datos locales</h3><p>La aplicación se ejecuta en la computadora del usuario. Las claves y tokens se almacenan localmente de forma protegida.</p></article>
+        <article><h3>Producción de video</h3><p>Organiza el guion, la narración, las escenas, los subtítulos, la música y el montaje de versiones horizontal y vertical.</p></article>
+        <article><h3>Biblioteca y revisión</h3><p>Conserva los proyectos y sus recursos para que el creador pueda revisar el resultado, ajustar metadatos y validar el material antes de iniciar una entrega.</p></article>
+        <article><h3>Publicación asistida</h3><p>Desde el video terminado, el usuario decide si lo prepara para YouTube o si lo envía a TikTok como borrador o mediante publicación directa autorizada.</p></article>
+      </div>
+    </section>
+
+    <section id="funciones" class="section detail-section">
+      <span class="eyebrow">Cómo funciona</span>
+      <h2>De principio a fin, dentro de la aplicación.</h2>
+      <div class="detail-grid">
+        <article><span>1</span><h3>Preparar una historia</h3><p>El creador crea y revisa el contenido, incluyendo los datos necesarios para cada plataforma.</p></article>
+        <article><span>2</span><h3>Generar y comprobar</h3><p>La aplicación monta los archivos y los deja disponibles para revisión en la Biblioteca antes de cualquier envío.</p></article>
+        <article><span>3</span><h3>Elegir el destino</h3><p>El creador abre el flujo de TikTok o YouTube desde el video listo. La aplicación no inicia publicaciones por el simple hecho de terminar un video.</p></article>
+        <article><span>4</span><h3>Confirmar la acción</h3><p>Para TikTok, el usuario revisa el texto, la privacidad y las opciones permitidas por su cuenta, y confirma el envío.</p></article>
       </div>
     </section>
 
@@ -57,16 +72,28 @@
         <p>El usuario conecta su propia cuenta mediante TikTok Login Kit. La aplicación muestra la cuenta conectada y métricas del creador, y ofrece dos flujos de Content Posting API:</p>
       </div>
       <ol class="steps">
-        <li><strong>Enviar como borrador</strong><span>El MP4 aprobado se envía al Inbox de TikTok para terminar la edición y publicación en TikTok.</span></li>
-        <li><strong>Publicación directa</strong><span>Antes de publicar se muestra una vista previa y controles editables de texto, privacidad, comentarios, Duet, Stitch y divulgación comercial o de IA.</span></li>
-        <li><strong>Consentimiento explícito</strong><span>Ningún video se publica automáticamente. El usuario confirma cada acción y puede desconectar TikTok en cualquier momento.</span></li>
+        <li><strong>Conectar una cuenta propia</strong><span>El usuario inicia Login Kit desde Configuración y autoriza únicamente los permisos solicitados para su propia cuenta.</span></li>
+        <li><strong>Consultar datos autorizados</strong><span>La aplicación puede mostrar el perfil básico, estadísticas y la lista de videos públicos para confirmar la conexión y revisar el desempeño de contenido autorizado.</span></li>
+        <li><strong>Enviar como borrador</strong><span>El MP4 aprobado se puede enviar al Inbox de TikTok para que el creador termine la edición y publicación dentro de TikTok.</span></li>
+        <li><strong>Publicación directa con confirmación</strong><span>Antes de publicar se muestra una vista previa y controles editables de texto, privacidad, comentarios, Duet, Stitch y divulgación comercial o de IA. El usuario debe aceptar expresamente la acción.</span></li>
       </ol>
+    </section>
+
+    <section id="seguridad" class="section safety-section">
+      <span class="eyebrow">Datos y control</span>
+      <h2>La conexión con TikTok está bajo control de la persona usuaria.</h2>
+      <div class="cards">
+        <article><h3>Permisos con propósito</h3><p>Los permisos de perfil, estadísticas y videos se usan para mostrar información de la cuenta conectada. Los permisos de carga y publicación se usan solo cuando el creador inicia el flujo correspondiente.</p></article>
+        <article><h3>Datos locales</h3><p>Los proyectos y ajustes permanecen principalmente en la computadora del usuario. Las credenciales de servicios se configuran localmente y no aparecen en este sitio público.</p></article>
+        <article><h3>Desconexión y ayuda</h3><p>La persona usuaria puede desconectar TikTok desde Configuración. Para soporte o solicitudes relacionadas con sus datos, puede usar el contacto publicado abajo.</p></article>
+      </div>
+      <p class="legal-links"><a href="privacidad.html">Leer Política de privacidad</a><a href="terminos.html">Leer Términos de servicio</a></p>
     </section>
 
     <section id="soporte" class="section support">
       <span class="eyebrow">Soporte</span>
       <h2>¿Necesitas ayuda?</h2>
-      <p>Para preguntas sobre la aplicación, conexión de cuentas o eliminación de datos, escribe a <a href="mailto:proyectosandy04@gmail.com">proyectosandy04@gmail.com</a>.</p>
+      <p>Para preguntas sobre la aplicación, conexión de cuentas o eliminación de datos, escribe a <a href="mailto:proyectosandy04@gmail.com">proyectosandy04@gmail.com</a>. Respondemos las solicitudes de soporte por este medio.</p>
     </section>
   </main>
 
